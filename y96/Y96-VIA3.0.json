@@ -1,0 +1,30 @@
+{   
+  "name": "Y96",
+  "vendorId": "0x0FF00",
+  "productId": "0x0960",
+  "matrix": {
+    "rows": 13, 
+    "cols": 10
+  },
+
+  "keycodes": ["qmk_rgb_matrix_keycodes"],
+  "menus": ["qmk_rgb_matrix"],
+
+  "customKeycodes": [
+    {"name": "OPENRGB", "title": "Change to OpenRGB mode", "shortName": "OPENRGB"},
+    {"name": "AUTOMOD", "title": "Change to Auto mode, auto switch between OpenRGB and SignalRGB", "shortName": "AUTOMOD"},
+    {"name": "SIGNRGB", "title": "Change to SignalRGB mode", "shortName": "SIGNRGB"},
+    {"name": "VIA_MOD", "title": "Change to VIA mode, use base RGB effect and VIA", "shortName": "VIA_MOD"},
+    {"name": "SW_RMOD", "title": "RGB mode switching, cycle between Auto, OpenRGB, SignalRGB, VIA", "shortName": "SW_RMOD"}
+  ],
+  "layouts": {
+    "keymap": [
+      [{"c":"#fb7279"},"6,1\nEsc",{"c":"#eee2d0"},"4,7\nF1","4,6\nF2","10,8\nF3","5,9\nF4","11,9\nF5","2,9\nF6","1,7\nF7","4,9\nF8","7,9\nF9","2,7\nF10","5,0\nF11","6,5\nF12",{"c":"#367f9a"},"11,7\nPrSc","3,2\nDel","1,0\nHome","8,0\nEnd","1,1\nPgUp","0,1\nPgDn"],
+      [{"c":"#eee2d0"},"7,0\n~","5,7\n1","6,7\n2","3,9\n3","7,2\n4","6,0\n5","2,1\n6","7,8\n7","3,3\n8","5,1\n9","5,3\n0","6,3\n-","6,9\n=",{"c":"#367f9a","w":2},"2,6\nBackspace","8,9\nNumLock","1,4\n/","1,2\n*","1,3\n-"],
+      [{"w":1.5},"3,1\nTab",{"c":"#eee2d0"},"2,0\nQ","6,6\nW","5,6\nE","4,8\nR","3,7\nT","3,5\nY","7,4\nU","8,8\nI","2,3\nO","11,8\nP","2,8\n[","5,4\n]",{"w":1.5},"1,5\n|","0,3\n7","1,9\n8","8,4\n9",{"c":"#367f9a","h":2},"0,4\n+"],
+      [{"w":1.75},"3,8\nCapsLock",{"c":"#eee2d0"},"0,8\nA","2,2\nS","3,4\nD","1,8\nF","9,9\nG","4,2\nH","5,2\nJ","6,2\nK","4,4\nL","6,8\n:","6,4\n\"",{"c":"#fb7279","w":2.25},"2,4\nEnter",{"c":"#eee2d0"},"12,8\n4","0,9\n5","8,3\n6"],
+      [{"c":"#367f9a","w":2.25},"12,0\nShift",{"c":"#eee2d0"},"9,8\nZ","4,0\nX","10,9\nC","2,5\nV","3,0\nB","7,6\nN","4,1\nM","3,6\n<","5,8\n>","4,5\n?",{"c":"#367f9a","w":1.75},"12,1\nShift","7,1\n↑",{"c":"#eee2d0"},"1,6\n1","8,1\n2","8,2\n3",{"c":"#367f9a","h":2},"0,7\nEnter"],
+      [{"w":1.25},"10,4\nCtrl",{"w":1.25},"9,6\nWin",{"w":1.25},"11,2\nAlt",{"w":6.25},"12,9\nSpace","11,3\nAlt","8,7\nMenu","10,5\nCtrl","7,5\n←","7,3\n↓","7,7\n→",{"c":"#eee2d0"},"0,6\n0","0,2\n."]
+    ]
+  }
+}
