@@ -386,5 +386,5 @@ export function Validate(endpoint) {
 }
 
 export function Image() {
-  return "https://github.com/mynameiswutong/public-things/blob/9408534eaa0c226b49c65c4a095904f7fc37624e/y96/Y96.png";
+  return "https://cdn.jsdelivr.net/gh/mynameiswutong/public-things@main/y96/Y96.png";
 }
